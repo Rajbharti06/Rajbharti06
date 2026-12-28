@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Raj Bharti: AI and cybersecurity engineer, founder of Firelly" />
+  <img src="assets/hero.svg" width="100%" alt="Raj Bharti, cybersecurity student and builder" />
 </div>
 
 <div align="center">
@@ -15,73 +15,64 @@
 <br/>
 
 <div align="center">
-  <b>Cybersecurity undergrad at RIT Croatia, Zagreb. Founder of <a href="https://www.firelly.in">Firelly</a>.</b><br/>
-  I build security and AI systems that run without sending your data anywhere,<br/>
-  and publish open research on how identity attacks actually succeed.
+  <b>Cybersecurity student at RIT Croatia, Zagreb. Founder of <a href="https://www.firelly.in">Firelly</a>.</b><br/>
+  I build security and AI tools, and I write about how identity attacks work.
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Competitions
+
+- **276th place**, HackerRank Orchestrate, May 2026, with [SafeRoute](https://github.com/Rajbharti06/SafeRoute)
+- #948 of 4,094, HackerRank Orchestrate, October 2026, with [Revenant](https://github.com/Rajbharti06/Revenant)
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Projects
+
+| Project | What it is |
+|:---|:---|
+| [**Revenant**](https://github.com/Rajbharti06/Revenant) | Checks whether personal data that was "deleted" is really gone from databases, logs and backups. |
+| [**Beespatch**](https://github.com/Rajbharti06/GROK-BUILD) | A team of AI agents that takes a client request from first message to checked result. Built with [Daron Ljubic](https://github.com/daronljubic). |
+| [**ARGUS**](https://github.com/Rajbharti06/ARGUS) | A security dashboard prototype for universities, with phishing analysis, threat feeds and breach modelling. Some modules still use sample data, and the README says which. |
+| [**SafeRoute**](https://github.com/Rajbharti06/SafeRoute) | Sorts support tickets using only the supplied help articles, and passes risky ones to a person. |
+
+<details>
+<summary><b>More projects</b></summary>
 
 <br/>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1800&pause=700&color=D9B45A&multiline=true&repeat=false&width=620&height=190&lines=$+whoami;%3E+AI+%26+cybersecurity+engineer+%C2%B7+founder+of+Firelly;$+status+--now;%3E+shipping+Firelly%2C+ARGUS+and+Orchestrator+X;$+rank+--latest;%3E+%23948+of+4%2C094+%C2%B7+HackerRank+Orchestrate%2C+Oct+2026" alt="Terminal: whoami, status, latest rank" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## ⛓️ Philosophy
-
-```python
-class RajBharti:
-    role     = ["AI & Cybersecurity Engineer", "Independent Researcher", "Founder @ Firelly"]
-    location = "Zagreb, Croatia"
-    focus    = "identity security · offline inference · multi-agent systems"
-
-    def principles(self) -> list:
-        return [
-            "run offline, zero data leaves the device",
-            "privacy by design, not as an afterthought",
-            "publish open research anyone can read",
-            "ship it, then prove it works",
-        ]
-
-    def current(self) -> str:
-        return "Firelly · ARGUS · Orchestrator X"
-```
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🏆 Recent Wins
-
-<div align="center">
-
-| | |
+| Project | What it is |
 |:---|:---|
-| 🥇 **#948 of 4,094** | HackerRank Orchestrate, October 2026 · "The Survivor" |
-| 🥈 **276th place** | HackerRank Orchestrate, May 2026 · with [SafeRoute](https://github.com/Rajbharti06/SafeRoute) |
-| 🧩 **2 agent skills published** | [Root-Cause Debugger](https://www.agensi.io/skills/root-cause-debugger-proven-bug-fixes) and [Layered Security Scan](https://www.agensi.io/skills/layered-security-scan-owasp-top-10) on Agensi |
-| 📄 **2 open-access case studies** | Harvard and Princeton breaches, on Zenodo |
+| [**Orchestrator X**](https://github.com/Rajbharti06/The-Orchestrator) | An experiment in having AI agents plan, build and check an app. |
+| [**HireFlow AI**](https://github.com/Rajbharti06/hireflow-ai) | Ranks resumes against a job description and explains each score. |
+| [**IntervAI**](https://github.com/Rajbharti06/IntervAI) | Mock interviews that react to silence and rambling. |
+| [**ClaimGuard Vision**](https://github.com/Rajbharti06/ClaimGuard-Vision) | Checks damage claims against photos. 75% claim status accuracy on 20 sample claims. |
+| [**PulseLock AI**](https://github.com/Rajbharti06/PulseLock-AI) | Hackathon prototype of a security check in front of patient data. |
+| [**SANJAYA Edge**](https://github.com/Rajbharti06/SANJAYA-EDGE) | Spots possible traffic violations in video and shows the matching Indian law. |
+| [**LoanDoc Guardian**](https://github.com/Rajbharti06/LoanDoc-Guardian) | Rule-based first check for loan agreements. |
+| [**Jarvis Coder**](https://github.com/Rajbharti06/Jarvis-Coder) | A code editor with an assistant that can run on local models. |
+| [**DRIFT**](https://github.com/Rajbharti06/DRIFT) | A daily word game for Reddit. |
+| [**Showrunner Agent Skills**](https://github.com/Rajbharti06/showrunner-agent-skills) | Skills for planning, writing and checking social content. |
 
-</div>
+I also published two agent skills on Agensi: [Root-Cause Debugger](https://www.agensi.io/skills/root-cause-debugger-proven-bug-fixes) and [Layered Security Scan](https://www.agensi.io/skills/layered-security-scan-owasp-top-10).
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🔬 Research
-
-<div align="center">
-
-| Paper | Venue | Status |
-|:---|:---|:---:|
-| **The Identity Exploitation Model** · quantifying compound breach risk in AiTM phishing campaigns | Preprint | 📝 Preprint |
-| [The Harvard University Data Breach: Identity-Centric Threats and the Failure of MFA](https://zenodo.org/records/19344102) | Zenodo | 📄 Open access |
-| [Princeton University Data Breach and Its Cybersecurity Implications in Higher Education](https://zenodo.org/records/19136388) | Zenodo | 📄 Open access |
-
-</div>
-
-> **The Identity Exploitation Model (IEM)** is a four-layer sequential framework that treats a breach as a chain rather than a set of independent failures. It computes end-to-end probability across Human Trust, Authentication, Interception and Privilege. Monte Carlo simulation over five documented university breaches puts FIDO2 migration at a 72% reduction in breach probability, against 15% for awareness training alone. Grounded in MITRE ATT&CK and STRIDE. ORCID [0009-0000-8162-7611](https://orcid.org/0009-0000-8162-7611).
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🌐 Live on the Web
+## Research
+
+These are preprints. They have not been peer reviewed.
+
+- [The Harvard University Data Breach: Identity-Centric Threats and the Failure of MFA](https://zenodo.org/records/19344102)
+- [Princeton University Data Breach and Its Cybersecurity Implications in Higher Education](https://zenodo.org/records/19136388)
+
+I am also working on the **Identity Exploitation Model**, which treats a phishing breach as four steps: trust, authentication, interception and privilege. In my own simulation of five university breaches, moving to FIDO2 keys cut the breach probability by 72%, and awareness training alone cut it by 15%. Those numbers depend on the probability ranges I chose for each step, so read them as a comparison between defences and not as a measured result.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Live on the web
 
 <div align="center">
 
@@ -96,166 +87,17 @@ class RajBharti:
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ⚙️ What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ ARGUS &nbsp;[→](https://github.com/Rajbharti06/ARGUS)
-**Autonomous Cyber Defense Platform**
-
-Seven-module SOC dashboard. VEIL for phishing triage on Qwen3.6-35B-A3B, ORACLE for attack correlation on NVIDIA Nemotron 49B, IDENTITY for behavioral trust scoring.
-
-Live CVE and CISA KEV feeds, real host telemetry. No mock data anywhere in production endpoints.
-
-`Python` `FastAPI` `React 18` `WebSockets`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Orchestrator X &nbsp;[→](https://github.com/Rajbharti06/The-Orchestrator)
-**Multi-Agent Software Factory**
-
-One plain-English prompt in; a planned, built, tested and deployed app out. 45 agents, 26 skills, 11 quality gates and 6 LLM providers, with a memory that makes every build smarter than the last.
-
-Ships to Vercel, Railway, Render or Fly.io.
-
-`JavaScript` `Node.js` `Multi-Agent LLMs`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔥 Firelly &nbsp;[→](https://www.firelly.in)
-**AI Test Prep That Calms Your Nerves**
-
-Free prep for IELTS, SAT, TOEFL, DET and AP. Mira, an AI mentor, coaches you from your own practice data. Calm Mode opens practice with a breathing exercise.
-
-Most prep platforms optimize for pressure. This one doesn't.
-
-`Next.js 15` `TypeScript` `Vercel`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 My Mitra &nbsp;[→](https://github.com/Rajbharti06/My-Mitra)
-**Privacy-First Offline AI Companion**
-
-100% on-device LLM inference at roughly 120ms latency on mid-range Android. Habits, journaling, routines, all stored locally.
-
-Zero exfiltration by architecture, not by policy. Nothing is ever transmitted.
-
-`Python` `FastAPI` `Ollama` `Mistral`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔒 ClaimGuard Vision &nbsp;[→](https://github.com/Rajbharti06/ClaimGuard-Vision)
-**Evidence-Based Claims Verification**
-
-Verifies insurance and delivery damage claims from images and conversation history. Deterministic guardrails override model hallucinations with hard business rules.
-
-Hardened against prompt injection hidden in images, with watermark detection to catch stock-photo fraud.
-
-`Python` `Vision LLMs` `Multi-Provider Failover`
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 PulseLock AI &nbsp;[→](https://github.com/Rajbharti06/PulseLock-AI)
-**Always-On Access Firewall**
-
-Intercepts every request touching patient data, whether it comes from a human, a service or an AI agent, and makes a real-time allow or deny decision before execution.
-
-`JavaScript` `Zero Trust`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 HireFlow AI &nbsp;[→](https://github.com/Rajbharti06/hireflow-ai)
-**AI Resume Screener** · `AGPL-3.0`
-
-Three-signal hybrid scoring: sentence embeddings, skill-graph overlap, LLM reasoning. Ranks 100+ resumes in seconds with plain-English explanations.
-
-Zero-Cost Mode runs fully offline on a local model. No API key needed.
-
-`Python` `Streamlit` `Supabase`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎤 IntervAI &nbsp;[→](https://github.com/Rajbharti06/IntervAI)
-**AI Interview Simulator**
-
-Real-time Whisper ASR under 2s latency. Detects hesitation, interrupts rambling, adapts tone to the interviewer personality you pick.
-
-Most people don't enjoy using it. That's the point.
-
-`Python` `Whisper` `Streamlit`
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🛰️ Orchestrator X, Live
-
-<div align="center">
-  <img src="assets/orchestrator-pipeline.svg" width="100%" alt="Orchestrator X pipeline: prompt, research, plan, architect, build, QA gates, deploy, then memory loops back to the start" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🧩 Agent Skills
-
-| Skill | What it does | |
-|:---|:---|:---:|
-| [**Root-Cause Debugger**](https://www.agensi.io/skills/root-cause-debugger-proven-bug-fixes) | Won't let an AI agent call a bug fixed until it's reproduced by a failing test, traced to its root cause, verified and checked for shortcuts. | `$12` |
-| [**Layered Security Scan**](https://www.agensi.io/skills/layered-security-scan-owasp-top-10) | OWASP Top 10 scan in three layers: 29 pattern rules, an optional Semgrep pass, then an agent review that drops false positives. | `Free` |
-| [**Showrunner Agent Skills**](https://github.com/Rajbharti06/showrunner-agent-skills) | 24 skills that plan, write and check content for YouTube, Instagram, TikTok, LinkedIn and more. No dependencies. | `Open source` |
-
-<details>
-<summary><b>More projects</b></summary>
-
-<br/>
-
-| Project | What it does |
-|:---|:---|
-| [**Revenant**](https://github.com/Rajbharti06/Revenant) | AI-assisted audit agent that proves whether "deleted" personal data is truly gone. |
-| [**SafeRoute**](https://github.com/Rajbharti06/SafeRoute) | Trust-aware AI support triage. Corpus-grounded routing with risk-aware escalation, self-verification and prompt-injection defense. 276th globally in HackerRank Orchestrate. |
-| [**SANJAYA Edge**](https://github.com/Rajbharti06/SANJAYA-EDGE) | AI road-safety copilot. Computer vision plus traffic-law context for real-time violation detection and multilingual alerts. |
-| [**LoanDoc Guardian**](https://github.com/Rajbharti06/LoanDoc-Guardian) | AI risk intelligence for syndicated loan documentation review. |
-| [**Jarvis Coder**](https://github.com/Rajbharti06/Jarvis-Coder) | Offline AI coding assistant. Monaco Editor and FastAPI with local inference, no GPU, no cloud. |
-| [**DRIFT**](https://github.com/Rajbharti06/DRIFT) | Daily cooperative word game on Reddit. Ten players relay a secret word through 3-word clues. The full chain reveals at midnight. |
-
-</details>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🧰 Stack
+## Tools I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,go,c,react,nextjs,fastapi,threejs,flutter,docker,linux,postgres,supabase,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nextjs,fastapi,nodejs,docker,postgres,supabase,vercel,linux&theme=dark" />
 </p>
 
-```
-AI / ML     Ollama · Mistral · Qwen3 · Whisper ASR · HuggingFace · LangChain · RAG · FAISS
-Agents      Multi-agent pipelines · Agent Skills · LLM routing · Eval loops
-Security    MITRE ATT&CK · STRIDE · Threat Modeling · Zero Trust · OSINT · Prompt-Injection Defense
-Web         Next.js · React Three Fiber · WebGL · GSAP · Lenis
-Infra       Docker · Cloudflare R2 · Vercel · Railway · Render · WebSockets
-```
+I build with AI coding tools, then run and test the results myself. I am also working on writing more JavaScript and Python without them.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 📈 Activity
+## Activity
 
 <div align="center">
 
@@ -280,7 +122,7 @@ Infra       Docker · Cloudflare R2 · Vercel · Railway · Render · WebSockets
 </div>
 
 <div align="center">
-  <h3>Build systems. Publish research. Ship things that matter.</h3>
+  <h3>Thanks for reading.</h3>
   <a href="https://rajbharti.in"><b>rajbharti.in</b></a>
   <br/><br/>
   <i>Portfolio · Publications · Full project list</i>
